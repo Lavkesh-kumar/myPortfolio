@@ -14,8 +14,8 @@ function Intro({ data }) {
                 <h1>Hi, I'm <span>{data.name}</span></h1>
                 <p className="tagline">{data.title}</p>
                 <div className="cta-buttons">
-                    <a onClick={() => scrollToSection('projects')} className="btn primary">View Projects</a>
-                    <a onClick={() => scrollToSection('contact')} className="btn secondary">Contact Me</a>
+                    <a href="#projects" onClick={() => scrollToSection('projects')} className="btn primary">View Projects</a>
+                    <a href="#contact" onClick={() => scrollToSection('contact')} className="btn secondary">Contact Me</a>
                 </div>
             </div>
         </section>
