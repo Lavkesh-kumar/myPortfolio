@@ -6,9 +6,11 @@ function Projects({ projects }) {
             <div className="project-image">
                 <img src={project.image} alt={project.title} />
             </div>
-            <div className="project-header">
-                <h3>{project.title}</h3>
-                <a href={project.githubUrl} className="btn-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <div className="project-info">
+                <div className="project-header">
+                    <h3>{project.title}</h3>
+                    <a href={project.githubUrl} className="btn-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
+                </div>
             </div>
         </div>
     );

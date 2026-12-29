@@ -1,18 +1,34 @@
-import React from 'react';
+import React, { useState } from 'react';
 
 function Navbar() {
+    const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
     const scrollToSection = (sectionId) => {
         const element = document.getElementById(sectionId);
         if (element) {
             element.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
+        setMobileMenuOpen(false);
     };
 
     return (
         <nav>
             <div className="container">
-                <h5>© Built by Lavkesh Kumar</h5>
-                <ul>
+                <div className="navbar-brand">
+                    <h5>Lavkesh Kumar</h5>
+                </div>
+                
+                <button 
+                    className="hamburger"
+                    onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                    aria-label="Toggle menu"
+                >
+                    <span className="hamburger-line"></span>
+                    <span className="hamburger-line"></span>
+                    <span className="hamburger-line"></span>
+                </button>
+
+                <ul className={`nav-menu ${mobileMenuOpen ? 'active' : ''}`}>
                     <li><a href="#intro" onClick={() => scrollToSection('intro')}>Home</a></li>
                     <li><a href="#about" onClick={() => scrollToSection('about')}>About</a></li>
                     <li><a href="#skills" onClick={() => scrollToSection('skills')}>Skills</a></li>
