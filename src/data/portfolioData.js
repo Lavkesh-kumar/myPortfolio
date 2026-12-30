@@ -5,7 +5,7 @@ const portfolioData = {
         email: "21je0509@iitism.ac.in",
         github: "https://github.com/Lavkesh-kumar/",
         linkedin: "https://www.linkedin.com/in/lavkesh-kumar-8ab549237/",
-        twitter: "https://x.com/Lavkesh60403871/"
+        twitter: "https://x.com/lavkeshyadav01"
     },
     
     about: {
