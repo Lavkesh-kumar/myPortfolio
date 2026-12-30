@@ -29,8 +29,8 @@ function Skills({ skills }) {
     return (
         <section id="skills" className="tech-stack">
             <div className="container">
-                <h2>Skills & Technologies</h2>
                 <div className="skills-container">
+                    <h2>Skills & Technologies</h2>
                     <SkillRow title="Languages" skillList={skills.languages} />
                     <SkillRow title="Web" skillList={skills.web} />
                     <SkillRow title="Tools" skillList={skills.tools} />

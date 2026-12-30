@@ -4,8 +4,8 @@ function About({ data }) {
     return (
         <section id="about" className="about">
             <div className="container">
-                <h2>About Me</h2>
                 <div className="about-content">
+                    <h2>About Me</h2>
                     <p className="bio">{data.bio}</p>
                     <div className="stats">
                         <div className="stat-card">

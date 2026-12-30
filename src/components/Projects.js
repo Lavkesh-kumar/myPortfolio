@@ -18,11 +18,13 @@ function Projects({ projects }) {
     return (
         <section id="projects" className="projects">
             <div className="container">
-                <h2>Projects</h2>
-                <div className="project-grid">
-                    {projects.map((project, index) => (
-                        <ProjectCard key={index} project={project} />
-                    ))}
+                <div className="projects-wrapper">
+                    <h2>Projects</h2>
+                    <div className="project-grid">
+                        {projects.map((project, index) => (
+                            <ProjectCard key={index} project={project} />
+                        ))}
+                    </div>
                 </div>
             </div>
         </section>

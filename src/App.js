@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import './App.css';
+import { ThemeProvider } from './context/ThemeContext';
 import portfolioData from './data/portfolioData';
 import Navbar from './components/Navbar';
 import Intro from './components/Intro';
@@ -10,7 +11,7 @@ import Projects from './components/Projects';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
-function App() {
+function AppContent() {
     useEffect(() => {
         // Scroll animations
         const observerOptions = {
@@ -50,6 +51,14 @@ function App() {
             <Contact data={portfolioData.personal} />
             <Footer />
         </div>
+    );
+}
+
+function App() {
+    return (
+        <ThemeProvider>
+            <AppContent />
+        </ThemeProvider>
     );
 }
 

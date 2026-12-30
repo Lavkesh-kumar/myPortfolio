@@ -17,8 +17,8 @@ function Experience({ experiences }) {
     return (
         <section id="experience" className="experience">
             <div className="container">
-                <h2>Work Experience</h2>
                 <div className="experience-timeline">
+                    <h2>Work Experience</h2>
                     {experiences.map((exp, index) => (
                         <ExperienceCard key={index} exp={exp} />
                     ))}

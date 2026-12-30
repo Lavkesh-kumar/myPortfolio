@@ -11,7 +11,7 @@ const portfolioData = {
     about: {
         bio: "Mathematics and Computing undergraduate at IIT Dhanbad with keen interest in software development, machine learning, statistics and finance. Passionate about building scalable applications and solving complex problems.",
         yearsOfExperience: 1,
-        projectsCompleted: 12
+        projectsCompleted: 20
     },
     
     skills: {
@@ -33,6 +33,12 @@ const portfolioData = {
             title: "AI/ML Intern",
             company: "Edunet Foundation",
             period: "Jan 2025 - Mar 2025",
+            location: "Remote"
+        },
+        {
+            title: "Machine Learning Summer School",
+            company: "Amazon",
+            period: "July 2024 - Aug 2024",
             location: "Remote"
         }
     ],

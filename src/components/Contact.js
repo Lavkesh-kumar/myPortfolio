@@ -21,48 +21,51 @@ function Contact({ data }) {
     return (
         <section id="contact" className="contact">
             <div className="container">
-                <h2>Get In Touch</h2>
-                <p>Feel free to reach out for collaborations or just a friendly chat!</p>
-                <form className="contact-form" onSubmit={handleSubmit}>
-                    <div className="form-group">
-                        <input
-                            type="text"
-                            name="name"
-                            placeholder="Your Name"
-                            value={formData.name}
-                            onChange={handleChange}
-                            required
-                        />
-                    </div>
-                    <div className="form-group">
-                        <input
-                            type="email"
-                            name="email"
-                            placeholder="Your Email"
-                            value={formData.email}
-                            onChange={handleChange}
-                            required
-                        />
-                    </div>
-                    <div className="form-group">
-                        <textarea
-                            name="message"
-                            placeholder="Your Message"
-                            rows="2"
-                            value={formData.message}
-                            onChange={handleChange}
-                            required
-                        />
-                    </div>
-                    <button type="submit" className="submit-btn">Send Message</button>
-                    {submitted && <p className="success-message">Message sent! Check your email client.</p>}
-                </form>
+                <div className="contact-wrapper">
+                    <h2>Get In Touch</h2>
+                    <p>Feel free to reach out for collaborations or just a friendly chat!</p>
+                    
+                    <form className="contact-form" onSubmit={handleSubmit}>
+                        <div className="form-group">
+                            <input
+                                type="text"
+                                name="name"
+                                placeholder="Your Name"
+                                value={formData.name}
+                                onChange={handleChange}
+                                required
+                            />
+                        </div>
+                        <div className="form-group">
+                            <input
+                                type="email"
+                                name="email"
+                                placeholder="Your Email"
+                                value={formData.email}
+                                onChange={handleChange}
+                                required
+                            />
+                        </div>
+                        <div className="form-group">
+                            <textarea
+                                name="message"
+                                placeholder="Your Message"
+                                rows="2"
+                                value={formData.message}
+                                onChange={handleChange}
+                                required
+                            />
+                        </div>
+                        <button type="submit" className="submit-btn">Send Message</button>
+                        {submitted && <p className="success-message">Message sent! Check your email client.</p>}
+                    </form>
 
-                <div className="contact-links">
-                    <a href={`mailto:${data.email}`}>Email</a>
-                    <a href={data.github} target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href={data.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href={data.twitter} target="_blank" rel="noopener noreferrer">Twitter</a>
+                    <div className="contact-links">
+                        <a href={`mailto:${data.email}`}>Email</a>
+                        <a href={data.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href={data.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href={data.twitter} target="_blank" rel="noopener noreferrer">Twitter</a>
+                    </div>
                 </div>
             </div>
         </section>
