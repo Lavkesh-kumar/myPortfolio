@@ -14,10 +14,6 @@ function AnimatedOrb() {
                         <stop offset="0" stopColor="#ff8a2b" stopOpacity="0.55"></stop>
                         <stop offset="1" stopColor="#ff8a2b" stopOpacity="0"></stop>
                     </radialGradient>
-                    <radialGradient id="orb-shadow">
-                        <stop offset="0" stopColor="#1b2024" stopOpacity="0.22"></stop>
-                        <stop offset="1" stopColor="#1b2024" stopOpacity="0"></stop>
-                    </radialGradient>
                 </defs>
 
                 <path d="M-196 0H196M0-196V196" className="orb-faint" strokeDasharray="2 6"></path>
@@ -70,7 +66,6 @@ function AnimatedOrb() {
                     <line x1="118" x2="124" className="orb-line" transform="rotate(350)"></line>
                 </g>
 
-                <ellipse cx="0" cy="168" rx="120" ry="16" fill="url(#orb-shadow)"></ellipse>
                 <circle r="96" fill="url(#orb-glow)"></circle>
                 <circle r="72" fill="url(#orb-core)" className="orb-core"></circle>
                 <circle r="52" className="orb-line"></circle>

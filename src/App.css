@@ -286,11 +286,6 @@ section {
     fill: var(--accent);
 }
 
-.orb-mute {
-    fill: var(--accent);
-    opacity: 0.4;
-}
-
 .orb-spin {
     animation: spin 10s linear infinite;
 }
@@ -713,22 +708,45 @@ section {
     gap: 1.2rem;
     justify-content: center;
     flex-wrap: wrap;
+    background: var(--surface);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 2px solid var(--border);
+    width: fit-content;
+    margin: 0 auto;
 }
 
 .contact-links a {
     color: var(--text);
     text-decoration: none;
-    padding: 11px 24px;
+    padding: 12px;
     border: 2px solid var(--accent);
-    border-radius: 8px;
+    border-radius: 10px;
     font-weight: 600;
     transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+}
+
+.contact-links a svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--accent);
+    color: var(--accent);
 }
 
 .contact-links a:hover {
     background: var(--accent);
     color: white;
-    transform: translateY(-2px);
+    transform: scale(1.1);
+}
+
+.contact-links a:hover svg {
+    stroke: white;
+    color: white;
 }
 
 /* ─── FOOTER ─────────────────────────────────────── */
@@ -830,7 +848,8 @@ footer {
     .submit-btn { padding: 11px 28px; font-size: 0.9rem; }
 
     .contact-wrapper > p { font-size: 0.95rem; margin-bottom: 1.5rem; }
-    .contact-links { gap: 0.8rem; }
-    .contact-links a { width: 100%; max-width: 240px; padding: 10px 20px; font-size: 0.9rem; }
+    .contact-links { gap: 0.8rem; padding: 1rem; }
+    .contact-links a { width: 45px; height: 45px; padding: 10px; }
+    .contact-links a svg { width: 20px; height: 20px; }
 }
 
