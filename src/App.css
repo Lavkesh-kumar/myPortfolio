@@ -1,6 +1,6 @@
 :root[data-theme="light"] {
     --bg: #e8eaf0;
-    --grid-line: rgba(160, 165, 185, 0.08);
+    --grid-line: rgba(160, 165, 185, 0.10);
     --surface: #ffffff;
     --text: #1a1a1a;
     --text-secondary: #4a4a4a;
@@ -706,41 +706,61 @@ footer {
     .hamburger.active .hamburger-line:nth-child(2) { opacity: 0; }
     .hamburger.active .hamburger-line:nth-child(3) { transform: rotate(-45deg) translate(7px, -7px); }
 
-    .intro { padding: 30px 16px; }
+    .intro { padding: 20px 16px; }
     
     .intro-content {
         flex-direction: column;
-        padding: 2rem 1.5rem;
+        padding: 1.5rem 1.2rem;
         gap: 1.5rem;
     }
 
     .intro-text { text-align: center; }
-    .intro-orb { min-height: 300px; }
-    .animated-orb { max-width: 250px; }
+    .intro-orb { min-height: 250px; }
+    .animated-orb { max-width: 220px; }
 
-    .intro h1 { font-size: 2rem; }
-    .tagline { font-size: 1rem; }
+    .intro h1 { font-size: 1.8rem; margin-bottom: 0.8rem; }
+    .tagline { font-size: 0.95rem; margin-bottom: 1.5rem; }
 
-    .cta-buttons { flex-direction: column; align-items: center; }
-    .btn { width: 100%; max-width: 280px; }
+    .cta-buttons { flex-direction: column; align-items: center; gap: 0.8rem; }
+    .btn { width: 100%; max-width: 240px; padding: 11px 28px; font-size: 0.9rem; }
 
-    .about, .tech-stack, .experience, .projects, .contact { padding: 30px 16px; }
-    .about h2, .tech-stack h2, .experience h2, .projects h2, .contact h2 { font-size: 1.7rem; }
+    .about, .tech-stack, .experience, .projects, .contact { padding: 20px 16px; }
+    .about h2, .tech-stack h2, .experience h2, .projects h2, .contact h2 { 
+        font-size: 1.5rem; 
+        margin-top: -0.5rem;
+        margin-bottom: 1rem;
+    }
 
-    .about-content, .skills-container, .experience-timeline, .contact-form { 
-        padding: 1.8rem 1.2rem; 
+    .about-content, .skills-container, .experience-timeline, .projects-wrapper, .contact-wrapper { 
+        padding: 1.5rem 1rem; 
         border-radius: 12px;
     }
 
     .stats, .project-grid { grid-template-columns: 1fr; }
 
-    .exp-header { flex-direction: column; gap: 0.5rem; }
+    .stat-card { padding: 1.5rem 1rem; }
+    .stat-card h3 { font-size: 2.2rem; }
+
+    .skill-row { flex-direction: column; align-items: flex-start; gap: 0.8rem; padding: 0.8rem 0; }
+    .skill-category { min-width: 100px; font-size: 0.75rem; }
+    .skill-list { gap: 0.5rem; }
+    .skill-badge { font-size: 0.75rem; padding: 0.3rem 0.6rem; }
+
+    .experience-card { padding: 1.4rem 1rem; }
+    .exp-header { flex-direction: column; gap: 0.3rem; }
     .experience-card .period { white-space: normal; }
 
     .project-header { flex-direction: column; align-items: flex-start; }
+    .project-image { height: 150px; }
+    .project-info { padding: 1.2rem; }
 
-    .skill-row { flex-direction: column; align-items: flex-start; }
+    .contact-form { gap: 1rem; }
+    .contact-form input,
+    .contact-form textarea { padding: 11px 12px; font-size: 0.95rem; }
+    .submit-btn { padding: 11px 28px; font-size: 0.9rem; }
 
-    .contact-links { flex-direction: column; align-items: center; }
-    .contact-links a { width: 100%; max-width: 280px; text-align: center; }
+    .contact-wrapper > p { font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .contact-links { gap: 0.8rem; }
+    .contact-links a { width: 100%; max-width: 240px; padding: 10px 20px; font-size: 0.9rem; }
 }
+
