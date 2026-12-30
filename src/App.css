@@ -15,7 +15,7 @@
 
 :root[data-theme="dark"] {
     --bg: #0a0a0a;
-    --grid-line: rgba(255, 255, 255, 0.08);
+    --grid-line: rgba(255, 255, 255, 0.06);
     --surface: #1a1a1a;
     --text: #ffffff;
     --text-secondary: #d0d0d0;
@@ -88,31 +88,95 @@ section {
     color: var(--text);
 }
 
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navbar-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+.navbar-text h5 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0;
+}
+
+.navbar-text p {
+    font-size: 0.75rem;
+    color: var(--text-tertiary);
+    margin: 0;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
 .nav-controls {
     display: flex;
     align-items: center;
     gap: 1.5rem;
 }
 
+.nav-menu {
+    display: flex;
+    gap: 2.5rem;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    list-style: none;
+}
+
 .theme-toggle {
     background: transparent;
     border: 2px solid var(--border);
     color: var(--text);
-    width: 42px;
-    height: 42px;
+    width: 52px;
+    height: 52px;
     border-radius: 50%;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.2rem;
     transition: all 0.3s ease;
+    position: relative;
+}
+
+.theme-toggle svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--accent);
+}
+
+.theme-toggle.light {
+    border-color: rgba(255, 157, 77, 0.3);
+    background: rgba(255, 157, 77, 0.05);
+}
+
+.theme-toggle.dark {
+    border-color: rgba(255, 157, 77, 0.4);
+    background: rgba(255, 157, 77, 0.08);
 }
 
 .theme-toggle:hover {
-    background: var(--surface);
     border-color: var(--accent);
-    transform: rotate(20deg);
+    background: var(--surface);
+    transform: scale(1.1);
+}
+
+.theme-toggle:hover svg {
+    stroke: var(--accent);
 }
 
 .hamburger {
@@ -122,14 +186,6 @@ section {
     border: none;
     cursor: pointer;
     gap: 5px;
-}
-
-.hamburger-line {
-    width: 25px;
-    height: 3px;
-    background: var(--text);
-    border-radius: 2px;
-    transition: all 0.3s ease;
 }
 
 .nav-menu {
@@ -681,11 +737,16 @@ footer {
 @media (max-width: 768px) {
     .hamburger { display: flex; }
 
+    .navbar-logo { width: 36px; height: 36px; }
+    .navbar-text h5 { font-size: 0.95rem; }
+    .navbar-text p { font-size: 0.7rem; }
+
     .nav-menu {
         display: none;
         position: absolute;
         top: 100%;
-        left: 0;
+        left: 50%;
+        transform: translateX(-50%);
         right: 0;
         flex-direction: column;
         background: var(--nav-bg);
@@ -693,6 +754,7 @@ footer {
         box-shadow: 0 4px 10px var(--card-shadow);
         border-bottom: 1px solid var(--border);
         gap: 0;
+        width: 100%;
     }
 
     .nav-menu.active { display: flex; }
