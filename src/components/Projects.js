@@ -1,19 +1,24 @@
 import React from 'react';
 
 function Projects({ projects }) {
-    const ProjectCard = ({ project }) => (
-        <div className="project-card">
-            <div className="project-image">
-                <img src={project.image} alt={project.title} />
-            </div>
-            <div className="project-info">
-                <div className="project-header">
-                    <h3>{project.title}</h3>
-                    <a href={project.githubUrl} className="btn-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
+    const ProjectCard = ({ project }) => {
+        const isLiveLink = project.githubUrl.includes('vercel.app') || project.githubUrl.includes('netlify.app');
+        const linkText = isLiveLink ? 'Live →' : 'GitHub →';
+        
+        return (
+            <div className="project-card">
+                <div className="project-image">
+                    <img src={project.image} alt={project.title} />
+                </div>
+                <div className="project-info">
+                    <div className="project-header">
+                        <h3>{project.title}</h3>
+                        <a href={project.githubUrl} className="btn-link" target="_blank" rel="noopener noreferrer">{linkText}</a>
+                    </div>
                 </div>
             </div>
-        </div>
-    );
+        );
+    };
 
     return (
         <section id="projects" className="projects">

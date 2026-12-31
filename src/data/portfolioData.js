@@ -11,7 +11,7 @@ const portfolioData = {
     about: {
         bio: "Mathematics and Computing undergraduate at IIT Dhanbad with keen interest in software development, machine learning, statistics and finance. Passionate about building scalable applications and solving complex problems.",
         yearsOfExperience: 1,
-        projectsCompleted: 20
+        projectsCompleted: 23
     },
     
     skills: {
@@ -44,6 +44,24 @@ const portfolioData = {
     ],
     
     projects: [
+        {
+            title: "CryptoSphere",
+            image: require('../assets/cryptosphere.png'),
+            technologies: ["React", "Node.js", "Web3", "Blockchain", "Cryptocurrency"],
+            githubUrl: "https://cryptosphere-hq.vercel.app/"
+        },
+        {
+            title: "Twiggy Genie",
+            image: require('../assets/twiggy-genie.png'),
+            technologies: ["React", "TypeScript", "AI", "API Integration", "Web App"],
+            githubUrl: "https://twiggy-genie-lime-pi.vercel.app/"
+        },
+        {
+            title: "ContextIQ",
+            image: require('../assets/ContextIQ.png'),
+            technologies: ["Python", "NLP", "Machine Learning", "AI", "Context Analysis"],
+            githubUrl: "https://github.com/Lavkesh-kumar/ContextIQ"
+        },
         {
             title: "TravelBizz",
             image: require('../assets/travelBizz.png'),
