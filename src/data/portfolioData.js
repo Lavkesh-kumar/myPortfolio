@@ -75,10 +75,10 @@ const portfolioData = {
             githubUrl: "https://github.com/Lavkesh-kumar/DEMENTIA-DISEASES-ANALYSIS/"
         },
         {
-            title: "AgriSmart",
-            image: require('../assets/agrismart.png'),
-            technologies: ["XGBoost", "LightGBM", "TabNet", "Flask", "Python", "Data Visualization"],
-            githubUrl: "https://github.com/Lavkesh-kumar/Crop-and-Fertilizer-Recommendation-System/"
+            title: "StudyNotion",
+            image: require('../assets/studyNotion.png'),
+            technologies: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Razorpay"],
+            githubUrl: "https://github.com/Lavkesh-kumar/EdtechPlatform"
         }
     ]
 };
